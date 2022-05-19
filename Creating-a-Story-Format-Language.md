@@ -50,7 +50,7 @@ While the above usage of regular expressions (abbreviated as "RegEx") can seem v
 ```javascript
 // Look for (break:)
 // If found, convert into '<br>'
-text = result.replace('(break:)','<br>');
+text = text.replace('(break:)','<br>');
 ```
 
 In the above code, any time the search pattern `(break:)` appears, it would be replaced with `<br>`.
